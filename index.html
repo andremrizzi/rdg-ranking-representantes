@@ -161,35 +161,38 @@ var CORES=['#a9dcf5','#d3eefb','#a0a0b0','#8b7355','#3ecf72','#60c9e8','#e07060'
 // Atualize estes dois blocos a cada semana
 // ============================================================
 var dSem=[
-  {cod:'00018',vlr:146947.26,qtde:1074,pedidos:12,cliNov:0,cliCompra:8,ticket:136.8224022},
-  {cod:'00032',vlr:116060.838,qtde:778,pedidos:13,cliNov:0,cliCompra:5,ticket:149.178455},
-  {cod:'06693',vlr:105624.6,qtde:754,pedidos:10,cliNov:0,cliCompra:4,ticket:140.0856764},
-  {cod:'00037',vlr:60246.2,qtde:418,pedidos:5,cliNov:0,cliCompra:3,ticket:144.1296651},
-  {cod:'07606',vlr:57578.8,qtde:412,pedidos:6,cliNov:0,cliCompra:2,ticket:139.7543689},
-  {cod:'00045',vlr:55122.3,qtde:347,pedidos:5,cliNov:0,cliCompra:3,ticket:158.8538905},
+  {cod:'00018',vlr:284311.9,qtde:2017,pedidos:24,cliNov:1,cliCompra:12,ticket:140.9578086},
+  {cod:'00032',vlr:201026.838,qtde:1378,pedidos:27,cliNov:0,cliCompra:10,ticket:145.8830464},
+  {cod:'00045',vlr:143442.4,qtde:966,pedidos:18,cliNov:0,cliCompra:9,ticket:148.4910973},
+  {cod:'00037',vlr:126528.6,qtde:894,pedidos:9,cliNov:0,cliCompra:5,ticket:141.5308725},
+  {cod:'06693',vlr:125891.6,qtde:894,pedidos:13,cliNov:0,cliCompra:5,ticket:140.8183445},
+  {cod:'07606',vlr:125493,qtde:890,pedidos:12,cliNov:0,cliCompra:3,ticket:141.0033708},
+  {cod:'06672',vlr:94020.3,qtde:657,pedidos:11,cliNov:0,cliCompra:2,ticket:143.1054795},
   {cod:'07607',vlr:48825.3,qtde:347,pedidos:7,cliNov:0,cliCompra:2,ticket:140.7069164},
   {cod:'07520',vlr:44838.6,qtde:304,pedidos:6,cliNov:0,cliCompra:3,ticket:147.4953947},
-  {cod:'06672',vlr:37841.9,qtde:281,pedidos:6,cliNov:0,cliCompra:1,ticket:134.6686833},
-  {cod:'08092',vlr:21159.7,qtde:153,pedidos:3,cliNov:1,cliCompra:1,ticket:138.2986928},
+  {cod:'08281',vlr:41648.2,qtde:308,pedidos:1,cliNov:1,cliCompra:1,ticket:135.2214286},
+  {cod:'08092',vlr:26378,qtde:190,pedidos:4,cliNov:2,cliCompra:2,ticket:138.8315789},
   {cod:'07890',vlr:13416.9,qtde:111,pedidos:2,cliNov:0,cliCompra:1,ticket:120.872973},
-  {cod:'07608',vlr:12144.2,qtde:78,pedidos:1,cliNov:0,cliCompra:1,ticket:155.6948718}
+  {cod:'07608',vlr:12144.2,qtde:78,pedidos:1,cliNov:0,cliCompra:1,ticket:155.6948718},
+  {cod:'07741',vlr:7397.7,qtde:53,pedidos:1,cliNov:1,cliCompra:1,ticket:139.5792453}
 ];
 var dAcum=[
-  {cod:'00032',vlr:732508.914,qtde:5247,pedidos:82,cliNov:2,cliCompra:34,ticket:139.6052819},
-  {cod:'07606',vlr:414956.7,qtde:2853,pedidos:47,cliNov:4,cliCompra:16,ticket:145.4457413},
-  {cod:'06693',vlr:328072.26,qtde:2325,pedidos:32,cliNov:0,cliCompra:11,ticket:141.1063484},
-  {cod:'00018',vlr:271858.655,qtde:1954,pedidos:28,cliNov:2,cliCompra:19,ticket:139.1293014},
+  {cod:'00032',vlr:817474.914,qtde:5847,pedidos:96,cliNov:2,cliCompra:39,ticket:139.8109995},
+  {cod:'07606',vlr:482870.9,qtde:3331,pedidos:53,cliNov:4,cliCompra:17,ticket:144.9627439},
+  {cod:'00018',vlr:409223.295,qtde:2897,pedidos:40,cliNov:3,cliCompra:23,ticket:141.2576096},
+  {cod:'06693',vlr:348339.26,qtde:2465,pedidos:35,cliNov:0,cliCompra:12,ticket:141.3141014},
+  {cod:'00037',vlr:289931.6,qtde:2034,pedidos:21,cliNov:0,cliCompra:11,ticket:142.5425762},
   {cod:'07607',vlr:230955.3,qtde:1687,pedidos:30,cliNov:0,cliCompra:10,ticket:136.9029638},
-  {cod:'00037',vlr:223649.2,qtde:1558,pedidos:17,cliNov:0,cliCompra:9,ticket:143.5489089},
-  {cod:'06672',vlr:160781.3,qtde:1147,pedidos:23,cliNov:0,cliCompra:6,ticket:140.1755013},
+  {cod:'06672',vlr:216959.7,qtde:1523,pedidos:28,cliNov:0,cliCompra:7,ticket:142.4554826},
+  {cod:'00045',vlr:203024.8,qtde:1382,pedidos:27,cliNov:0,cliCompra:13,ticket:146.9065123},
+  {cod:'08281',vlr:160003.1,qtde:1159,pedidos:14,cliNov:6,cliCompra:6,ticket:138.0527179},
   {cod:'07890',vlr:146155.9,qtde:1081,pedidos:15,cliNov:1,cliCompra:8,ticket:135.2043478},
   {cod:'07520',vlr:139064.2,qtde:958,pedidos:19,cliNov:1,cliCompra:9,ticket:145.1609603},
-  {cod:'08281',vlr:118354.9,qtde:851,pedidos:13,cliNov:5,cliCompra:5,ticket:139.0774383},
-  {cod:'00045',vlr:114704.7,qtde:763,pedidos:14,cliNov:0,cliCompra:7,ticket:150.3338139},
-  {cod:'08092',vlr:111426.1,qtde:749,pedidos:8,cliNov:2,cliCompra:5,ticket:148.7664887},
+  {cod:'08092',vlr:116644.4,qtde:786,pedidos:9,cliNov:3,cliCompra:6,ticket:148.4025445},
   {cod:'07608',vlr:76092,qtde:510,pedidos:7,cliNov:0,cliCompra:4,ticket:149.2},
   {cod:'07891',vlr:38403.7,qtde:273,pedidos:3,cliNov:3,cliCompra:3,ticket:140.6728938},
-  {cod:'00040',vlr:29239.8,qtde:192,pedidos:3,cliNov:0,cliCompra:1,ticket:152.290625}
+  {cod:'00040',vlr:29239.8,qtde:192,pedidos:3,cliNov:0,cliCompra:1,ticket:152.290625},
+  {cod:'07741',vlr:7397.7,qtde:53,pedidos:1,cliNov:1,cliCompra:1,ticket:139.5792453}
 ];
 
 // ============================================================
@@ -251,7 +254,7 @@ function renderTop5(listaAcum){
 }
 
 // Ranking da atualização anterior para setas ▲▼
-var RANK_ANT_REP={'07606':1,'08281':2,'07890':3,'00032':4,'06693':5,'08092':6,'07520':7,'07607':8,'06672':9,'00037':10,'00018':11,'07608':12,'00040':13,'07891':14,'00045':15}; // ranking da atualização anterior (divulgado, 03/11)
+var RANK_ANT_REP={'07606':1,'06693':2,'07890':3,'08281':4,'00032':5,'08092':6,'07520':7,'00018':8,'07607':9,'00037':10,'06672':11,'07608':12,'00045':13,'00040':14,'07891':15}; // ranking da atualização anterior (divulgado, 12/11)
 
 var SUPER_COTA={}; // Inverno 2027: sem super cota
 function renderGrupo(){

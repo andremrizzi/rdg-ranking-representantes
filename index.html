@@ -25,13 +25,13 @@ body{font-family:'Segoe UI',sans-serif;background:var(--bg);color:var(--white);f
 .greg{font-size:.95rem;color:var(--white);margin-top:3px;}
 .g-body{padding:20px 24px;}
 .dest-wrap{margin-bottom:16px;}
-.dest-title{font-size:.95rem;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px;font-weight:700;}
+.dest-title{font-size:1.35rem;color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-weight:800;padding-left:12px;border-left:4px solid var(--gold);line-height:1.2;margin-bottom:14px;}
 .dest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
 .dest-card{background:linear-gradient(135deg,#a9dcf50a,#a9dcf514);border:1px solid #a9dcf533;border-radius:9px;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;}
 .dest-icon{font-size:1.6rem;margin-top:1px;}
 .dest-info .dn{font-size:1.05rem;font-weight:700;color:var(--gold);}
 .dest-info .ds{font-size:.85rem;color:var(--muted);margin-top:4px;line-height:1.4;}
-.g-rank-title{font-size:.95rem;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;font-weight:700;margin-top:16px;}
+.g-rank-title{font-size:1.35rem;color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-weight:800;padding-left:12px;border-left:4px solid var(--gold);line-height:1.2;margin-bottom:10px;margin-top:22px;}
 .g-col-hdrs{display:grid;grid-template-columns:44px 1fr 50px 88px 100px 90px;gap:6px;padding:0 12px;margin-bottom:4px;}
 .g-col-hdrs span{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;}
 .g-col-hdrs span:nth-child(n+3){text-align:right;}
@@ -99,23 +99,23 @@ body{font-family:'Segoe UI',sans-serif;background:var(--bg);color:var(--white);f
         <div class="dest-grid" id="g-dest"></div>
       </div>
       <div class="g-rank-title">Ranking % Cota - Colecao Inverno 2027</div>
+      <div id="g-info" style="color:var(--muted);font-size:1rem;font-weight:600;margin:0 0 14px 16px;"></div>
       <div class="g-col-hdrs">
         <span>#</span><span>Representante</span><span>UF</span><span>% Cota</span><span>Ticket Medio</span><span>Aberturas</span>
       </div>
       <div class="g-list" id="g-list"></div>
 
       <div class="g-tops" id="g-tops-wrap" style="grid-template-columns:repeat(2,1fr)">
-        <div class="g-top-card"><h4>🏆 Top 5 Quantidade</h4><div id="top5-qtde"></div></div>
-        <div class="g-top-card"><h4>🌿 Top 5 Aberturas</h4><div id="top5-aberturas"></div></div>
+        <div class="g-top-card"><h4>🏆 Top 10 Quantidade</h4><div id="top5-qtde"></div></div>
+        <div class="g-top-card"><h4>🆕 Top 10 Aberturas</h4><div id="top5-aberturas"></div></div>
       </div>
-      <div class="g-tops" id="g-tops-regioes" style="grid-template-columns:repeat(5,1fr);margin-top:14px;">
+      <div class="g-tops" id="g-tops-regioes" style="grid-template-columns:repeat(4,1fr);margin-top:14px;">
         <div class="g-top-card"><h4>🔵 Sul</h4><div id="top5-sul"></div></div>
         <div class="g-top-card"><h4>🟡 Sudeste</h4><div id="top5-sudeste"></div></div>
-        <div class="g-top-card"><h4>🟢 Centro-Oeste</h4><div id="top5-co"></div></div>
-        <div class="g-top-card"><h4>🟠 Nordeste</h4><div id="top5-nordeste"></div></div>
-        <div class="g-top-card"><h4>🔴 Norte</h4><div id="top5-norte"></div></div>
+                <div class="g-top-card"><h4>🟠 Nordeste</h4><div id="top5-nordeste"></div></div>
+        <div class="g-top-card"><h4>🔴 Norte / Centro-Oeste</h4><div id="top5-norte"></div></div>
       </div>
-      <div class="dest-title" style="margin-top:22px">Mais vendidas da colecao</div><div class="g-tops" style="grid-template-columns:repeat(2,1fr);margin-top:0"><div class="g-top-card g-ref-card"><h4>&#128089; Top 10 Feminino</h4><div class="g-ref-row"><span class="g-ref-n">1</span><span class="g-ref-nm"><b>CF22211</b><small>Calça Wide Leg</small></span></div><div class="g-ref-row"><span class="g-ref-n">2</span><span class="g-ref-nm"><b>CF22278</b><small>Calça Little Boot</small></span></div><div class="g-ref-row"><span class="g-ref-n">3</span><span class="g-ref-nm"><b>CF22210</b><small>Calça Wide Cropped</small></span></div><div class="g-ref-row"><span class="g-ref-n">4</span><span class="g-ref-nm"><b>CF22262</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">5</span><span class="g-ref-nm"><b>CF22322</b><small>Calça Wide Cropped</small></span></div><div class="g-ref-row"><span class="g-ref-n">6</span><span class="g-ref-nm"><b>CF22193</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">7</span><span class="g-ref-nm"><b>CF22325</b><small>Calça Wide Cropped</small></span></div><div class="g-ref-row"><span class="g-ref-n">8</span><span class="g-ref-nm"><b>CF22176</b><small>Calça Little Boot</small></span></div><div class="g-ref-row"><span class="g-ref-n">9</span><span class="g-ref-nm"><b>CF22264</b><small>Calça Mom</small></span></div><div class="g-ref-row"><span class="g-ref-n">10</span><span class="g-ref-nm"><b>CF22178</b><small>Calça Wide Cropped</small></span></div></div><div class="g-top-card g-ref-card"><h4>&#128086; Top 10 Masculino</h4><div class="g-ref-row"><span class="g-ref-n">1</span><span class="g-ref-nm"><b>CM30966</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">2</span><span class="g-ref-nm"><b>CM30961</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">3</span><span class="g-ref-nm"><b>CM31014</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">4</span><span class="g-ref-nm"><b>CM30974</b><small>Calça Sport Fino</small></span></div><div class="g-ref-row"><span class="g-ref-n">5</span><span class="g-ref-nm"><b>CM30968</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">6</span><span class="g-ref-nm"><b>CM30969</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">7</span><span class="g-ref-nm"><b>CM30976</b><small>Calça Sport Fino</small></span></div><div class="g-ref-row"><span class="g-ref-n">8</span><span class="g-ref-nm"><b>CM30962</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">9</span><span class="g-ref-nm"><b>CM30957</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">10</span><span class="g-ref-nm"><b>CM30954</b><small>Calça Cigarrete</small></span></div></div></div><div class="g-footer">
+      <div class="dest-title" style="margin-top:22px">Mais vendidas da colecao</div><div class="g-tops" style="grid-template-columns:repeat(2,1fr);margin-top:0"><div class="g-top-card g-ref-card"><h4>&#128089; Top 15 Feminino</h4><div class="g-ref-row"><span class="g-ref-n">1</span><span class="g-ref-nm"><b>CF22211</b><small>Calça Wide Leg</small></span></div><div class="g-ref-row"><span class="g-ref-n">2</span><span class="g-ref-nm"><b>CF22278</b><small>Calça Little Boot</small></span></div><div class="g-ref-row"><span class="g-ref-n">3</span><span class="g-ref-nm"><b>CF22262</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">4</span><span class="g-ref-nm"><b>CF22322</b><small>Calça Wide Cropped Lipo</small></span></div><div class="g-ref-row"><span class="g-ref-n">5</span><span class="g-ref-nm"><b>CF22210</b><small>Calça Wide Cropped</small></span></div><div class="g-ref-row"><span class="g-ref-n">6</span><span class="g-ref-nm"><b>CF22264</b><small>Calça Mom</small></span></div><div class="g-ref-row"><span class="g-ref-n">7</span><span class="g-ref-nm"><b>CF22307</b><small>Calça Mom</small></span></div><div class="g-ref-row"><span class="g-ref-n">8</span><span class="g-ref-nm"><b>CF22178</b><small>Calça Wide Cropped</small></span></div><div class="g-ref-row"><span class="g-ref-n">9</span><span class="g-ref-nm"><b>CF22325</b><small>Calça Wide Cropped</small></span></div><div class="g-ref-row"><span class="g-ref-n">10</span><span class="g-ref-nm"><b>CF22176</b><small>Calça Little Boot</small></span></div><div class="g-ref-row"><span class="g-ref-n">11</span><span class="g-ref-nm"><b>CF22261</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">12</span><span class="g-ref-nm"><b>CF22234</b><small>Calça Wide Leg</small></span></div><div class="g-ref-row"><span class="g-ref-n">13</span><span class="g-ref-nm"><b>CF22193</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">14</span><span class="g-ref-nm"><b>CF22279</b><small>Calça Wide Leg</small></span></div><div class="g-ref-row"><span class="g-ref-n">15</span><span class="g-ref-nm"><b>CF22183</b><small>Calça Wide Cropped</small></span></div></div><div class="g-top-card g-ref-card"><h4>&#128086; Top 15 Masculino</h4><div class="g-ref-row"><span class="g-ref-n">1</span><span class="g-ref-nm"><b>CM30966</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">2</span><span class="g-ref-nm"><b>CM30961</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">3</span><span class="g-ref-nm"><b>CM31014</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">4</span><span class="g-ref-nm"><b>CM30976</b><small>Calça Sport Fino</small></span></div><div class="g-ref-row"><span class="g-ref-n">5</span><span class="g-ref-nm"><b>CM30969</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">6</span><span class="g-ref-nm"><b>CM30974</b><small>Calça Sport Fino</small></span></div><div class="g-ref-row"><span class="g-ref-n">7</span><span class="g-ref-nm"><b>CM30959</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">8</span><span class="g-ref-nm"><b>CM30967</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">9</span><span class="g-ref-nm"><b>CM30954</b><small>Calça Cigarrete</small></span></div><div class="g-ref-row"><span class="g-ref-n">10</span><span class="g-ref-nm"><b>CM30968</b><small>Calça Slim</small></span></div><div class="g-ref-row"><span class="g-ref-n">11</span><span class="g-ref-nm"><b>CM30953</b><small>Calça Cigarrete</small></span></div><div class="g-ref-row"><span class="g-ref-n">12</span><span class="g-ref-nm"><b>CM30957</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">13</span><span class="g-ref-nm"><b>CM30952</b><small>Calça Cigarrete</small></span></div><div class="g-ref-row"><span class="g-ref-n">14</span><span class="g-ref-nm"><b>CM30962</b><small>Calça Skinny</small></span></div><div class="g-ref-row"><span class="g-ref-n">15</span><span class="g-ref-nm"><b>CM30971</b><small>Calça Slim</small></span></div></div></div><div class="g-footer">
         <div class="g-msg"><p id="g-msgt">--</p><small>RDG JEANS - INVERNO 2027</small></div>
         <div class="g-leg">Ativo | Aguardando inicio<br><span style="color:var(--gold);font-size:.65rem">* Destaque da semana</span></div>
       </div>
@@ -149,7 +149,7 @@ var REPS={
   '07741':{n:'WEMERSON',uf:'SE',r:'Sergipe/Alagoas',c:2500,reg:'Nordeste'},
   '07606':{n:'WELLS',uf:'ES',r:'Espirito Santo',c:5500,reg:'Sudeste'},
   '07889':{n:'JUSCELINO',uf:'BA',r:'Bahia',c:3000,reg:'Nordeste'},
-  '07891':{n:'ALLAN',uf:'PA',r:'Amapa/Para/Goias/Tocantins',c:6500,reg:'Norte'},
+  '07891':{n:'ALLAN',uf:'PA',r:'Para/Goias',c:6500,reg:'Norte'},
   '08093':{n:'PABLLO',uf:'SP',r:'Sao Paulo',c:2500,reg:'Sudeste'},
   '08092':{n:'VELOSO',uf:'MG',r:'Minas Gerais',c:2500,reg:'Sudeste'},
   '08281':{n:'HERMINIO',uf:'SP',r:'Sao Paulo',c:2500,reg:'Sudeste'},
@@ -211,7 +211,7 @@ function buildLista(dados){
     var cod=chaves[i],info=REPS[cod],v=m[cod]||{};
     var qtde=v.qtde||0,vlr=v.vlr||0;
     lista.push({cod:cod,nome:info.n,uf:info.uf,regiao:info.r,reg:info.reg,cota:info.c,
-      qtde:qtde,vlr:vlr,cliNov:v.cliNov||0,pedidos:v.pedidos||0,
+      qtde:qtde,vlr:vlr,cliNov:v.cliNov||0,pedidos:v.pedidos||0,cliCompra:v.cliCompra||0,
       ticket:qtde>0?vlr/qtde:0,pct:qtde>0?(qtde/info.c*100):0,ativo:qtde>0});
   }
   lista.sort(function(a,b){return b.pct-a.pct;});
@@ -223,29 +223,32 @@ function calcDestaques(listaSem){
   var evol=listaSem.filter(function(r){return r.ativo;}).sort(function(a,b){return b.pct-a.pct;});
   if(evol.length>0){var mx=evol[0].pct,emp=evol.filter(function(r){return Math.abs(r.pct-mx)<0.01;});dest.push({cods:emp.map(function(r){return r.cod;}),nome:emp.map(function(r){return r.nome;}).join(' e '),icon:'⚡',desc:'Maior evolucao na cota esta semana - '+mx.toFixed(1)+'% atingido'});emp.forEach(function(r){usados.push(r.cod);});}
   var ab=[].concat(listaSem.filter(function(r){return r.ativo&&r.cliNov>0;})).sort(function(a,b){return b.cliNov-a.cliNov;});
-  if(ab.length>0){var mx2=ab[0].cliNov,emp2=ab.filter(function(r){return r.cliNov===mx2;});dest.push({cods:emp2.map(function(r){return r.cod;}),nome:emp2.map(function(r){return r.nome;}).join(', '),icon:'🌿',desc:'Mais aberturas na semana - '+mx2+' cliente'+(mx2>1?'s':'')+' novo'+(mx2>1?'s':'')});emp2.forEach(function(r){usados.push(r.cod);});}
-  var pd=[].concat(listaSem.filter(function(r){return r.ativo&&r.pedidos>0;})).sort(function(a,b){return b.pedidos-a.pedidos;});
-  if(pd.length>0){var mx3=pd[0].pedidos,emp3=pd.filter(function(r){return r.pedidos===mx3;});dest.push({cods:emp3.map(function(r){return r.cod;}),nome:emp3.map(function(r){return r.nome;}).join(', '),icon:'📋',desc:'Mais pedidos incluidos na semana - '+mx3+' pedido'+(mx3>1?'s':'')});}
+  if(ab.length>0){var mx2=ab[0].cliNov,emp2=ab.filter(function(r){return r.cliNov===mx2;});dest.push({cods:emp2.map(function(r){return r.cod;}),nome:emp2.map(function(r){return r.nome;}).join(', '),icon:'🆕',desc:'Mais aberturas na semana - '+mx2+' cliente'+(mx2>1?'s':'')+' novo'+(mx2>1?'s':'')});emp2.forEach(function(r){usados.push(r.cod);});}
+  var pd=[].concat(listaSem.filter(function(r){return r.ativo&&r.cliCompra>0;})).sort(function(a,b){return b.cliCompra-a.cliCompra;});
+  if(pd.length>0){var mx3=pd[0].cliCompra,emp3=pd.filter(function(r){return r.cliCompra===mx3;});dest.push({cods:emp3.map(function(r){return r.cod;}),nome:emp3.map(function(r){return r.nome;}).join(', '),icon:'🤝',desc:'Mais clientes atendidos na semana - '+mx3+' cliente'+(mx3>1?'s':'')});}
   if(dest.length===0){dest.push({cods:[],nome:'--',icon:'⏳',desc:'Sem dados disponiveis'});dest.push({cods:[],nome:'--',icon:'⏳',desc:'Os destaques serao calculados automaticamente'});dest.push({cods:[],nome:'--',icon:'⏳',desc:'Criterios: evolucao, aberturas e pedidos'});}
   return dest;
 }
 
 function renderTop5(listaAcum){
-  var medalhas=['🥇','🥈','🥉','4°','5°'];
+  var medalhas=['🥇','🥈','🥉','4°','5°','6°','7°','8°','9°','10°'];
   var ativos=listaAcum.filter(function(r){return r.ativo;});
-  var topQ=[].concat(ativos).sort(function(a,b){return b.qtde-a.qtde;}).slice(0,5);
+  var zerosHtml=function(l){return l.length?'<div style="color:var(--muted);font-size:.7rem;padding:8px 0 0;border-top:1px solid #1a1a1a;margin-top:4px;line-height:1.4">Sem vendas: '+l.map(function(r){return r.nome;}).join(', ')+'</div>':'';};
+  var topQ=[].concat(ativos).sort(function(a,b){return b.qtde-a.qtde;}).slice(0,10);
   var h1='';
   for(var i=0;i<topQ.length;i++)h1+='<div class="g-top-row"><span class="g-top-medal">'+medalhas[i]+'</span><span class="g-top-name">'+topQ[i].nome+'</span></div>';
   document.getElementById('top5-qtde').innerHTML=h1;
-  var mapaRegioes={Sul:'top5-sul',Sudeste:'top5-sudeste','Centro-Oeste':'top5-co',Nordeste:'top5-nordeste',Norte:'top5-norte'};
-  Object.keys(mapaRegioes).forEach(function(rg){
-    var reps=ativos.filter(function(r){return r.reg===rg;}).sort(function(a,b){return b.qtde-a.qtde;}).slice(0,5);
+  var mapaRegioes={Sul:['top5-sul'],Sudeste:['top5-sudeste'],Nordeste:['top5-nordeste'],'Norte / Centro-Oeste':['top5-norte']};
+  var grupoReg=function(r){return (r.reg==='Norte'||r.reg==='Centro-Oeste')?'Norte / Centro-Oeste':r.reg;};
+    Object.keys(mapaRegioes).forEach(function(rg){
+    var reps=ativos.filter(function(r){return grupoReg(r)===rg;}).sort(function(a,b){return b.qtde-a.qtde;});
     var h='';
     for(var i=0;i<reps.length;i++)h+='<div class="g-top-row"><span class="g-top-medal">'+medalhas[i]+'</span><span class="g-top-name">'+reps[i].nome+'</span></div>';
     if(!h)h='<div style="color:var(--muted);font-size:.78rem;padding:8px 0;">Sem ativos</div>';
-    document.getElementById(mapaRegioes[rg]).innerHTML=h;
+    listaAcum.filter(function(r){return !r.ativo&&grupoReg(r)===rg;}).sort(function(a,b){return a.nome.localeCompare(b.nome);}).forEach(function(r){h+='<div class="g-top-row" style="opacity:.55"><span class="g-top-medal" style="color:var(--muted)">-</span><span class="g-top-name" style="color:var(--muted)">'+r.nome+'</span></div>';});
+    document.getElementById(mapaRegioes[rg][0]).innerHTML=h;
   });
-  var topA=[].concat(ativos).filter(function(r){return r.cliNov>0;}).sort(function(a,b){return b.cliNov-a.cliNov;}).slice(0,5);
+  var topA=[].concat(ativos).filter(function(r){return r.cliNov>0;}).sort(function(a,b){return b.cliNov-a.cliNov;}).slice(0,10);
   var h3='';
   for(var i=0;i<topA.length;i++)h3+='<div class="g-top-row"><span class="g-top-medal">'+medalhas[i]+'</span><span class="g-top-name">'+topA[i].nome+'</span><span class="g-top-val">'+topA[i].cliNov+'</span></div>';
   if(!h3)h3='<div style="color:var(--muted);font-size:.78rem;padding:8px 0;">Sem aberturas registradas</div>';
@@ -257,7 +260,7 @@ var RANK_ANT_REP={'07606':1,'08281':2,'00032':3,'06693':4,'08092':5,'00018':6,'0
 
 var SUPER_COTA={}; // Inverno 2027: sem super cota
 function renderGrupo(){
-  var sn=7,sp='23/11 a 29/11',msg='A coleção Inverno 2027 está aberta! Cada visita, cada pedido conta. Vamos juntos para o melhor resultado!',falt=Math.max(0,24-sn);
+  var sn=7,sp='23/11 a 29/11',msg='O resultado da coleção é de todos nós. Cada cliente atendido hoje aproxima o grupo da meta. Vamos juntos!',falt=Math.max(0,24-sn);
   setText('g-semn',sn);setText('g-per',sp);setText('g-falt',falt);
   var listaAcum=buildLista(dAcum),listaSem=buildLista(dSem);
   var dest=calcDestaques(listaSem);
@@ -288,6 +291,8 @@ function renderGrupo(){
   }
   document.getElementById('g-list').innerHTML=gh;
   renderTop5(listaAcum);
+  var DATA_VENDAS_ATE='29/11/2026';
+  setText('g-info','Vendas até '+DATA_VENDAS_ATE+'  |  '+listaAcum.filter(function(r){return r.ativo;}).length+' de '+listaAcum.length+' representantes já iniciaram a coleção');
   setText('g-msgt',msg);
 }
 
